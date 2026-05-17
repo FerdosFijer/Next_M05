@@ -43,7 +43,7 @@ const user2: User = {
 
 
 //! For Boliean
-type IsAdmin = true;
+type IsAdmin = boolean;
 const isAdmin: IsAdmin = true;
 
 //! For String
